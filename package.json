@@ -16,7 +16,7 @@
     "@tanstack/react-query-devtools": "^5.108.4",
     "@terraformer/wkt": "^2.2.2",
     "@tmcw/togeojson": "^7.1.4",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "change-case": "^5.4.4",
     "framer-motion": "^14.14.0",
     "javascript-time-ago": "^2.6.4",
